@@ -37,16 +37,5 @@ R-SPACE/
 
 El juego está en un único archivo HTML que contiene CSS y JavaScript.
 
-## 🔮 Ideas para futuras versiones
-- [ ] Más tipos de enemigos y patrones de ataque.
-- [ ] Más diseños de jefes.
-- [ ] Música y sonido ampliados.
-- [ ] Compatibilidad con mando.
-- [ ] Controles táctiles para móvil.
-- [ ] Menú de ajustes y opciones gráficas.
-- [ ] Nuevos escenarios.
 
-## 👨‍💻 Proyecto
-**R-SPACE 2.0 — Protocolo de Supervivencia**
-
-Proyecto independiente para aprendizaje y entretenimiento.
+## Creado por rTech.
